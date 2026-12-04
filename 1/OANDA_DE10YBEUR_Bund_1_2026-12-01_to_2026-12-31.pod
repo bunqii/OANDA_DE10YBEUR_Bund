@@ -6,7 +6,7 @@
   "chunk_end": "2026-12-31",
   "parquet_file": "OANDA_DE10YBEUR_Bund_1_2026-12-01_to_2026-12-31.parquet",
   "data_file": "OANDA_DE10YBEUR_Bund_1_2026-12-01_to_2026-12-31.parquet",
-  "row_count": 1847,
+  "row_count": 2863,
   "first_candle": {
     "time": 1796084100,
     "Time": "2026-12-01T00:15:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 2
   },
   "last_candle": {
-    "time": 1796245080,
-    "Time": "2026-12-02T20:58:00.000000000Z",
-    "open": 122.594,
-    "high": 122.594,
-    "low": 122.584,
-    "close": 122.584,
-    "volume": 11
+    "time": 1796346060,
+    "Time": "2026-12-04T01:01:00.000000000Z",
+    "open": 122.824,
+    "high": 122.834,
+    "low": 122.814,
+    "close": 122.824,
+    "volume": 6
   },
   "csv_file": "OANDA_DE10YBEUR_Bund_1_2026-12-01_to_2026-12-31.parquet",
-  "csv_row_count": 1847,
+  "csv_row_count": 2863,
   "csv_first_candle": {
     "time": 1796084100,
     "Time": "2026-12-01T00:15:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 2
   },
   "csv_last_candle": {
-    "time": 1796245080,
-    "Time": "2026-12-02T20:58:00.000000000Z",
-    "open": 122.594,
-    "high": 122.594,
-    "low": 122.584,
-    "close": 122.584,
-    "volume": 11
+    "time": 1796346060,
+    "Time": "2026-12-04T01:01:00.000000000Z",
+    "open": 122.824,
+    "high": 122.834,
+    "low": 122.814,
+    "close": 122.824,
+    "volume": 6
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-02T21:55:14.000000000Z",
-  "generated_at": "2026-12-02T21:55:14.000000000Z",
+  "verified_at": "2026-12-04T01:03:57.000000000Z",
+  "generated_at": "2026-12-04T01:03:57.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-12-01T16:01:00Z",
-        "to": "2026-12-02T20:59:00Z",
+        "from": "2026-12-02T20:53:00Z",
+        "to": "2026-12-04T01:02:00Z",
         "code": 200,
         "msg": "OK"
       }
